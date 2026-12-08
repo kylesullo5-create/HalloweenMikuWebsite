@@ -1,0 +1,66 @@
+/* Set basic page settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Responsive container settings */
+body {
+    background-image: url('https://www.dropbox.com/scl/fi/rulfpn8s1diggsmev4xb5/eerie-forest-with-sinister-trees-along-a-dim-path-on-a-winter-s-night-silhouette-concept-free-photo.jpg?rlkey=zorh7cdcbehqulatmndo79z2v&st=e1dssc8e&dl=1');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    min-width: 400px;
+    background-color: rgba(54, 117, 136, 0.6); /* 60% opacity */
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin-left:auto;
+    margin-right: auto;
+}
+
+/* Styling for the image in the header */
+.header img {
+    width: 100%;
+    height: auto;
+    max-width: 400px;
+    margin-bottom: 20px;
+}
+
+/* Text styles */
+h1 {
+    color: orange;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+	font-family: "Georgia", Times, serif;
+}
+h2 {
+	color: orange;
+	font-family: "Georgia", Times, serif;
+}
+p {
+    color: gold;
+    font-size: 1.2em;
+	font-family: "Garamond", serif;
+}
+
+/* Responsive behavior */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2em;
+		color: orange;
+    }
+	
+    p {
+        font-size: 1em;
+    }
+}
